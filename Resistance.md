@@ -39,6 +39,7 @@ Semiconductors have on average moderate resistance. They are most commonly made 
 ---
 
 *References:*   
+
 https://electronicsclub.info/resistance.htm
 
 https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law?_ga=2.200380327.844022478.1561942042-1684579667.1531009928#resistance
