@@ -1,4 +1,4 @@
-Class 01
-- Concepts:
+### Class 01
+_Concepts_
 * [Resistance](Resistance)
 * [Capacitance](Capacitance)
