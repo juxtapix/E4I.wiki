@@ -30,15 +30,11 @@ When a capacitor is charged, that charge can also be thought if as energy. `E = 
 
 ## Capacitive Reactance
 
->""Within an ac circuit, the amount of charge moves back and forth in the circuit every cycle, so the rate of movement of charge (current) is proportional to voltage, capacitance, and frequency.""
-
->""When the effect of capacitance and frequency are considered together, they form a quantity similar to resistance.""
-
->""The unit for reactance is the ohm, just as for resistors"" ""However, since no actual heat is being generated, the effect is termed capacitive reactance. ""
-
->""The reactance is large at low frequencies and small at high frequencies. For steady DC which is zero frequency, Xc is infinite (total opposition), hence the rule that capacitors pass AC but block DC.
-
->For example a 1µF capacitor has a reactance of 3.2kohm for a 50Hz signal, but when the frequency is higher at 10kHz its reactance is only 16ohm.""
+>"Within an ac circuit, the amount of charge moves back and forth in the circuit every cycle, so the rate of movement of charge (current) is proportional to voltage, capacitance, and frequency.
+When the effect of capacitance and frequency are considered together, they form a quantity similar to resistance.
+The unit for reactance is the ohm, just as for resistors. However, since no actual heat is being generated, the effect is termed capacitive reactance.
+The reactance is large at low frequencies and small at high frequencies. For steady DC which is zero frequency, Xc is infinite (total opposition), hence the rule that capacitors pass AC but block DC.
+For example, a 1µF capacitor has a reactance of 3.2kohm for a 50Hz signal, but when the frequency is higher at 10kHz its reactance is only 16ohm."
 
 ---
 
