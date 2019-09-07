@@ -1,5 +1,3 @@
-## Capacitance
-
 Reading:
 2.23.1 Determining Capacitance pg.97
 
