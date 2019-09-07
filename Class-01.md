@@ -1,5 +1,3 @@
-## Class 01
-
 ### Concepts:
 - Electricity and electrons / Power and energy
 - AC / DC
