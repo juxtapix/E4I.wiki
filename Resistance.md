@@ -1,5 +1,3 @@
-## Resistance
-
 Reading:
 2.5 Resistance, Resistivity, Conductivity pg.23
 
