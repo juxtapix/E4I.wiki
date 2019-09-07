@@ -20,3 +20,5 @@
 ### Readings:
 - Theory of Electronics: 2.1 - 2.16
 - Hands-on Electronics: 7.3 - 7.5
+
+[subfolder/subpage.md](01_concepts/Resistance.md)
