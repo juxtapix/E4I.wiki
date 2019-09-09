@@ -66,6 +66,10 @@ Similarly, capacitors can discharge immediately when the leads are connected. To
 
 
 ## Capacitor circuits (examples)
+- Decoupling (Bypass) Capacitors
+- Power Supply Filtering (Power Conditioning)
+- Energy Storage and Supply
+- Signal Filtering (High-pass and low-pass filters)
 
 ---
 References:
