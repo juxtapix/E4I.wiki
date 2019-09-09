@@ -102,7 +102,7 @@ References:
 
 https://electronicsclub.info/resistors.htm   
 https://electronicsclub.info/vdivider.htm   
-https://learn.sparkfun.com/tutorials/resistors .  
+https://learn.sparkfun.com/tutorials/resistors   
 
 
 
