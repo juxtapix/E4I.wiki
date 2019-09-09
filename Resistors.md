@@ -18,6 +18,7 @@ Every resistor has a specific resistance, which is measured in ohms Ω (omega).
 
 #### Symbols
 In a circuit schematic, resistors are labeled as R1, R2, etc. and is shown as these symbols:
+<img src="https://cdn.sparkfun.com/r/600-600/assets/f/c/c/c/b/515dbf24ce395f2359000000.png" alt="Resistor">
 
 
 #### Types
