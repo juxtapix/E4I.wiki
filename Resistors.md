@@ -67,8 +67,16 @@ The power, P, developed in a resistor can be worked out using these equations:
 <br>
 
 ## Resistors in Series and Parallel
-- 2.12.3 Resistors in Series
-- 2.12.2 Resistors in Parallel
+
+#### Resistors in Series 
+When resistors are connected in series, electric current needs to flow all of them, one after the next. This means it's getting limited/restricted more with each resistor. The total resistance in this case is calculated by adding all the resistor values together.
+
+R1 + R2 + R3 ....
+
+#### Resistors in Parallel 
+- Current flowing through resistors connected in parallel is a different story since it can flow through all the resistors at the same time. The calculation for the total resistance of N number of resistors is the inverse of the sum of all inverse resistances.
+
+1/R(total) = 1/R1 + 1/R2 + 1/R3... 
 
 <br>
 
