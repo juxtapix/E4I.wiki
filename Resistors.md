@@ -9,19 +9,16 @@ The resistor can be connected in either direction (it does not have a power or g
 
 The most common use of resistor is to limit the current in a part of a circuit; using a resistor with an LED to avoid burning out the LED. They can also be used to reduce the voltage being supplied to a part of a circuit by making a voltage divider. You can also combine a resistor with a capacitor to create timing circuits.
 
-<br>
 
 ## Resistor Units
 Every resistor has a specific resistance, which is measured in ohms Ω (omega).
 
-<br>
 
 ## Identifying Resistors
 
 #### Symbols
 In a circuit schematic, resistors are labeled as R1, R2, etc. and is shown as these symbols:
 
-<br>
 
 #### Types
 Resistors come in many packages and sizes depending on their power rating. The most common ones that we use here are in a through-hole 1/2W package.
@@ -32,7 +29,6 @@ Resistors come in many packages and sizes depending on their power rating. The m
 - photo resistors
 - thermistors
 
-<br>
 
 #### Codes
 Through-hole resistors use a color-coded system for noting their values. The most common resistor has 4 color bands.
@@ -45,7 +41,6 @@ If a resistor has bands of red (2), violet (7), yellow (4 zeros) and gold bands 
 
 There are many online and app-based resistor calculators you can reference.
 
-<br>
 
 #### Values
 There isn't a readily available resistor for every possible value. While it might make sense to create resistors in increments of 10Ω in small values, once you get into 10,000Ω, a 10Ω difference would not make a significant difference, especially when you factor in the tolerance.
@@ -54,7 +49,6 @@ I.E. A 4700ohm resistor with a tolerance of ±10% will have a value within 10% o
 
 The E12 series - The most common resistor values comes in a series with 12 values (10, 12, 15, 18, 22, 27, 33, 39, 47, 56, 68, 82) and a tolerance of 10%. These values are then multiplied by powers of 10 to get 100, 120, 150 etc.
 
-<br>
 
 #### Power Ratings
 Power is the rate at which energy is converted into something else. In the case of a resistor, when current flows through it, the energy is converted into heat. It is measured in Watts.
@@ -64,7 +58,6 @@ Every resistor has a maximum power rating and for most circuits, the heat is not
 The power, P, developed in a resistor can be worked out using these equations:
 > P = V² / R  or  P = I² × R
 
-<br>
 
 ## Resistors in Series and Parallel
 
@@ -76,9 +69,8 @@ When resistors are connected in series, electric current needs to flow all of th
 #### Resistors in Parallel 
 - Current flowing through resistors connected in parallel is a different story since it can flow through all the resistors at the same time. The calculation for the total resistance of N number of resistors is the inverse of the sum of all inverse resistances.
 
-1/R(total) = 1/R1 + 1/R2 + 1/R3... 
+> 1/R(total) = 1/R1 + 1/R2 + 1/R3... 
 
-<br>
 
 ## Substituting resistors
 
@@ -91,12 +83,10 @@ When you are building a circuit, your calculations may state that you need a 670
 
 When working with a power hungry circuit, the current flowing through a resistor can cause it to get very hot! Make sure to always use resistors with the proper power rating. If the power rating is not specified for resistors in a circuit, the standard 1/4 or 1/2 watt resistors are usually okay to use.
 
-<br>
 
 #### Safety
 If a resistor is overloaded with current, it will become very hot and darken in color. It could even melt or catch fire. Incredibly, the resistor may still be functioning once it gets to this point, although it may just be operating at a lower resistance.
 
-<br>
 
 ## Resistor circuits (examples)
 
@@ -105,7 +95,6 @@ If a resistor is overloaded with current, it will become very hot and darken in 
 - Variable resistor
 - Resistor ladder
 
-<br>
 
 ---
 References:
