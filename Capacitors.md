@@ -61,7 +61,7 @@ Capacitors are able to store a charge for a very long time, even after their pow
 When connected to a power source, the capacitor is charged immediately. To slow down the charging time, a resistor can be placed between the capacitor and the power source because it can limit the current flow into the capacitor.
 
 
-**Dischanrging a Capacitor**   
+**Discharging a Capacitor**   
 Similarly, capacitors can discharge immediately when the leads are connected. To slow down the rate of discharge, connect a resistor across it to limit the flow of electrons.
 
 
