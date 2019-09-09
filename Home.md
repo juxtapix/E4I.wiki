@@ -178,7 +178,7 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
 **Readings**   
 This class will use as a backbone the book "Practical Electronics for Inventors - 4th Edition" by Paul Scherz and Simon Monk, this is a required textbook.
 
-**Supplies**
+**Supplies**   
 You will need basic supplies for circuit prototyping. [list](Supplies)
 
 **Assessment**  
