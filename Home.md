@@ -1,7 +1,7 @@
 # Electronics for Inventors
 
 Pedro Oliveira  
-pedro.itp@nyu.edu  
+pedro.itp(at)nyu.edu  
 NYU ITP, Fall 2019  
 MON 3:20-6:15pm
 
@@ -13,7 +13,8 @@ This course is an applications-driven intro to electronics for inventors. Throug
 
 Topics will include basic principles of electricity, as well as an understanding of electronics components such as resistors, capacitors, diodes, transistors, audio amplifiers, and timers.
 
----
+This class will use as a backbone the book "Practical Electronics for Inventors - 4th Edition" by Paul Scherz and Simon Monk.
+
 
 ## Syllabus
 
@@ -51,24 +52,121 @@ Topics will include basic principles of electricity, as well as an understanding
   * NPN 3904 LED flasher / touch sensor
 
 ### Class #3:
+- **Concepts:**
+  * Oscillators and Timers              
+  * Integrated Circuits
+- **Components:**
+  * 555 timer IC - Astable mode
+- **Tools/Skills:**
+  * Reading and Designing Schematics
+  * Oscilloscope 101
+- **LAB:**
+  * 555 LED Flasher  
+  * 555 LED Breather
 
 ### Class #4:
+- **Concepts:**
+  * Oscillators and Timers              
+  * Integrated Circuits
+- **Components:**
+  * 555 timer IC - Monostable and Bistable mode
+- **Tools/Skills:**
+  * Soldering
+  * Prototyping Boards
+- **LAB:**
+  * 555 bounce-free latched switch /
+  * 555 Toggle switch (bistable)
 
 ### Class #5:
+- **Concepts:**
+  * Electrical Signals                   
+  * Gain                                
+  * Feedback
+- **Components:**
+  * Operational Amplifiers
+- **Tools/Skills:**
+  * Function Generator
+  * Oscilloscope 102
+- **LAB:**
+  * LM358 electret microphone preamplifier
 
 ### Class #6:
+- **Concepts:**
+  * Digital Circuits                     
+    - Combinational
+    - Sequential
+  * Boolean logic                        
+  * Logic Level   
+- **Components:**
+  * NAND IC
+  * Shift Register IC
+- **Tools/Skills:**
+  * Logic Probe
+- **LAB:**
+  * Shift Register  
+  * NAND Logic
 
 ### Class #7:
+- **Concepts:**
+  * Digital Signals                       
+  * PWM (Pulse With Modulation)           
+  * Step and Direction                    
+- **Components:**
+  * Motors and Actuators
+- **Tools/Skills:**
+  * Debugging Circuits / Systems
+- **LAB:**
+  * PWM stepper  
+  * PWM servo (using 555)
 
 ### Class #8:
+- **Concepts:**
+  * Audio
+  * Noise
+  * Signal Generator
+- **Components:**
+  * ASIC IC
+- **LAB:**
+  * DTMF tone decoder  
+  * Speaker amplifier
 
 ### Class #9:
+- **Concepts:**
+  * Power Supplies
+  * AC / DC
+- **Components:**
+  * Transformer
+  * Voltage regulator
+  * Bridge rectifier
+- **LAB:**
+  * Variable Power Supply
 
 ### Class #10:
+- **Concepts:**
+  * Microcontrollers
+  * Sensors
+  * Conditioning signals
+- **Components:**
+  * Microcontrollers
+  * Sensors
+- **LAB:**
+  * Arduino from Scratch (ATMEGA328)
 
 ### Class #11:
+- **Concepts:**
+  * Protocols (RS232/485/Midi/DMX512)
+- **Components:**
+  * MAX485
+- **LAB:**
+  * MAX485 / DMX
 
 ### Class #12:
+- **Concepts:**
+  * TBD
+- **Components:**
+  * TBD
+- **LAB:**
+  * TBD
 
 ---
 
