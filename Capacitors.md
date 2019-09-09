@@ -75,5 +75,4 @@ Similarly, capacitors can discharge immediately when the leads are connected. To
 References:
 
 https://electronicsclub.info/capacitors.htm   
-
 https://learn.sparkfun.com/tutorials/capacitors
