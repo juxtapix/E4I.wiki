@@ -67,7 +67,7 @@ When resistors are connected in series, electric current needs to flow all of th
 > R(total) = R1 + R2 + R3 ....
 
 #### Resistors in Parallel 
-- Current flowing through resistors connected in parallel is a different story since it can flow through all the resistors at the same time. The calculation for the total resistance of N number of resistors is the inverse of the sum of all inverse resistances.
+Current flowing through resistors connected in parallel is a different story since it can flow through all the resistors at the same time. The calculation for the total resistance of N number of resistors is the inverse of the sum of all inverse resistances.
 
 > 1/R(total) = 1/R1 + 1/R2 + 1/R3... 
 
