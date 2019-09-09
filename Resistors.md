@@ -101,8 +101,8 @@ If a resistor is overloaded with current, it will become very hot and darken in 
 References:
 
 https://electronicsclub.info/resistors.htm   
-
-https://learn.sparkfun.com/tutorials/resistors
+https://electronicsclub.info/vdivider.htm   
+https://learn.sparkfun.com/tutorials/resistors .  
 
 
 
