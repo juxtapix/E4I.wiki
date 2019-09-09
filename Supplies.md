@@ -1,0 +1,18 @@
+**These are examples of the items you will need.**   
+_You may order them from Amazon or any equivalent item from any other vendor._
+
+---
+
+<div class="style">
+                <p class="paragraph_style_1">5 - <a title="https://www.amazon.com/microtivity-IB401-400-point-Experiment-Breadboard/dp/B004RXKWDQ/ref=sr_1_1?ie=UTF8&amp;qid=1473606227&amp;sr=8-1&amp;keywords=IB401" href="https://www.amazon.com/microtivity-IB401-400-point-Experiment-Breadboard/dp/B004RXKWDQ/ref=sr_1_1?ie=UTF8&amp;qid=1473606227&amp;sr=8-1&amp;keywords=IB401">White breadboard</a>.  IB401 Microtivity from Amazon $6.15  each, you will need 5.<br /></p>
+                <p class="paragraph_style_1">1- <a title="https://www.amazon.com/TEKTON-3504-5-Inch-Precision-Needle/dp/B000NPR2KI/ref=sr_1_sc_1?ie=UTF8&amp;qid=1473606025&amp;sr=8-1-spell&amp;keywords=Texton+3504" href="https://www.amazon.com/TEKTON-3504-5-Inch-Precision-Needle/dp/B000NPR2KI/ref=sr_1_sc_1?ie=UTF8&amp;qid=1473606025&amp;sr=8-1-spell&amp;keywords=Texton+3504">Needle nose plier</a>  Texton 3504 Amazon $4.97<br /></p>
+                <p class="paragraph_style_1">1- <a title="https://www.amazon.com/Klein-11045-Stripper-Cutter-Yellow/dp/B0000302VP/ref=sr_1_1?ie=UTF8&amp;qid=1473606094&amp;sr=8-1&amp;keywords=Klein+11045" href="https://www.amazon.com/Klein-11045-Stripper-Cutter-Yellow/dp/B0000302VP/ref=sr_1_1?ie=UTF8&amp;qid=1473606094&amp;sr=8-1&amp;keywords=Klein+11045">Wire stripper</a>  Klein 11045 Amazon $14.59<br /></p>
+                <p class="paragraph_style_1">1- <a title="https://www.amazon.com/Xuron-170-II-Micro-Shear-Flush-Cutter/dp/B000IBSFAI/ref=sr_1_1?ie=UTF8&amp;qid=1473606157&amp;sr=8-1&amp;keywords=Xuron+170-II" href="https://www.amazon.com/Xuron-170-II-Micro-Shear-Flush-Cutter/dp/B000IBSFAI/ref=sr_1_1?ie=UTF8&amp;qid=1473606157&amp;sr=8-1&amp;keywords=Xuron+170-II">Flush wire cutter</a> Xuron 170-II Micro shear flush cutter Amazon $8.30<br /></p>
+                <p class="paragraph_style_1">1- <a title="https://www.amazon.com/Mastech-MS8268-MS8261-Digital-Multimeter/dp/B000JQ4O2U/ref=sr_1_5?ie=UTF8&amp;qid=1473606290&amp;sr=8-5&amp;keywords=multimeter" href="https://www.amazon.com/Mastech-MS8268-MS8261-Digital-Multimeter/dp/B000JQ4O2U/ref=sr_1_5?ie=UTF8&amp;qid=1473606290&amp;sr=8-5&amp;keywords=multimeter">Multimeter</a>  Mastech MS8268 Amazon $22.70<br /></p>
+                <p class="paragraph_style_1">1- <a title="https://www.amazon.com/Weller-WLC100-40-Watt-Soldering-Station/dp/B000AS28UC/ref=sr_1_6?s=hi&amp;ie=UTF8&amp;qid=1473607152&amp;sr=1-6&amp;keywords=soldering+iron" href="https://www.amazon.com/Weller-WLC100-40-Watt-Soldering-Station/dp/B000AS28UC/ref=sr_1_6?s=hi&amp;ie=UTF8&amp;qid=1473607152&amp;sr=1-6&amp;keywords=soldering+iron">Soldering iron </a>- Weller WLC-100 <span class="style_2">Amazon</span> $39.75<br /></p>
+                <p class="paragraph_style_1">1- <span style="line-height: 18px; " class="style_3">Kester 44 Rosin Core Solder 63/37 .031&quot; 1oz Dispense-Pak </span><span style="line-height: 24px; " class="style_4"> </span>Amazon $10.20<br /></p>
+                <p class="paragraph_style_1">1- <a title="https://www.amazon.com/600-Tool-Combination-Nutdriver-Screwdriver/dp/B000ZUBWIE/ref=sr_1_10?ie=UTF8&amp;qid=1473607002&amp;sr=8-10&amp;keywords=xcelite+screwdriver" href="https://www.amazon.com/600-Tool-Combination-Nutdriver-Screwdriver/dp/B000ZUBWIE/ref=sr_1_10?ie=UTF8&amp;qid=1473607002&amp;sr=8-10&amp;keywords=xcelite+screwdriver">Phillips and slot screwdriver</a> Xcelite 600 Amazon $12.90<br /></p>
+                <p class="paragraph_style_1"><br /></p>
+                <p class="paragraph_style_1"><br /></p>
+                <p class="paragraph_style_1"><br /></p>
+              </div>
