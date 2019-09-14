@@ -28,3 +28,9 @@ When the anode of the diode is given a voltage that is more positive than the ca
 - Voltage regulator (zener diode)
 - Diode logic
 - Charlieplexing
+
+---
+References:   
+
+https://electronicsclub.info/diodes.htm   
+https://learn.sparkfun.com/tutorials/diodes
