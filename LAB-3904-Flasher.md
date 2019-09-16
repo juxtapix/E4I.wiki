@@ -1,1 +1,1 @@
-<img src="https://d2w9rnfcy7mm78.cloudfront.net/5031083/original_783e344b5e63764965d071f0b2dc8538.png?1568602790" alt="3904 Flasher">
+<img src="https://d2w9rnfcy7mm78.cloudfront.net/5031235/original_04f8c0a5c2bd1ada9795ac8c673927c0.png?1568605613" alt="3904 Flasher">
