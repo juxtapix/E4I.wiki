@@ -74,7 +74,7 @@ Field-effect transistors have become increasingly more important than bipolar tr
 
 
 ---
-References:
+References:   
 https://electronicsclub.info/transistors.htm
 
 Testing Transistors:   
