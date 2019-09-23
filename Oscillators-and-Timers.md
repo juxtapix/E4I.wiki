@@ -7,7 +7,7 @@ Oscillators and timers are crucial building blocks of many electronics circuits 
 
 Oscillators are electronic circuits that produce a periodic, oscillating output signal. They are engineered to generate very specific and repetitive waveforms (think sine, square, sawtooth, triangular waves, etc.) at set frequencies and amplitudes that are referenced for the operation of the circuit.
 
-!! give some examples of electronics that use oscillators !!
+
 
 At the simplest level, oscillators can be used as a source of regular pulses, like a clock. Because they are designed to be very stable, adjustable and are capable of producing very accurate waveforms, they can be used as the time base for a frequency counter or as the local oscillator in a transmitter or receiver.
 
