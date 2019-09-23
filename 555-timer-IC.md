@@ -12,7 +12,6 @@ The astable mode of a 555 timer circuit is designed to perform as an oscillator.
 This mode is referred to as astable because the digital waveform that is output oscillates sharply between low (0V) and high (+Vs), with neither state being stable.
 
 
-<! animation !>
 
 **Lab:**      555 LED Flasher / 555 LED Breather
 
@@ -25,8 +24,6 @@ The monostable mode of the 555 acts as a simple timer. In this mode, the 555 use
 This mode is referred to as monostable because the circuit will produce a single pulse when triggered. It is only stable in the output low state while the triggered output high state is only temporary.
 
 
-<! animation !>
-
 **Lab:**      555 bounce-free latched switch (one shot)  
 
 
@@ -37,7 +34,5 @@ The bistable mode of a 555 timer circuit is designed to perform as a flip-flop, 
 
 Unlike the astable and monostable modes, this circuit does not require a RC circuit to set the timing. It very simply relies on a trigger pin and reset pin to switch between the two states; it's acts like a simple memory circuit.
 
-
-<! animation !>
 
 **Lab:**      555 toggle switch 
