@@ -13,7 +13,7 @@ Just as the large version of circuits, ICs can come in 3 different flavors:
 
 ***Digital (or logic) ICs*** can produce and respond to only high or low voltages (on or off). These ICs include logic gates (such as AND, OR, or NOR), microcontrollers, memories, binary counters, shift registers, multiplexers, encoders, and decoders.
 
-***Analog / Digital ICs*** has characteristics of both analog and digital ICs.
+***Analog / Digital ICs (MixSignal)*** has characteristics of both analog and digital ICs.
 
 
 
