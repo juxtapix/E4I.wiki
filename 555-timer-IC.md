@@ -24,7 +24,7 @@ The monostable mode of the 555 acts as a simple timer. In this mode, the 555 use
 This mode is referred to as monostable because the circuit will produce a single pulse when triggered. It is only stable in the output low state while the triggered output high state is only temporary.
 
 
-**Lab:**      555 bounce-free latched switch (one shot)  
+**Lab:**      555 bounce-free switch (one shot)  
 
 
 
