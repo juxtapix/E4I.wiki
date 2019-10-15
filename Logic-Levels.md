@@ -17,8 +17,6 @@ Logic 0 and Logic 1 can vary from system to system and is usually defined in the
 - CMOS Logic Levels (3.3v)
 - Arduino Logic Levels
 
-<!! Image side by side !!>
-
 ---
 References:
 
