@@ -108,6 +108,17 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
 
 ### Class #7:
 - **Concepts:**
+  * Power Supplies
+  * AC / DC
+- **Components:**
+  * Transformer
+  * Voltage regulator
+  * Bridge rectifier
+- **LAB:**
+  * Variable Power Supply
+
+### Class #8:
+- **Concepts:**
   * Digital Signals                       
   * PWM (Pulse With Modulation)           
   * Step and Direction                    
@@ -119,7 +130,7 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
   * PWM stepper  
   * PWM servo (using 555)
 
-### Class #8:
+### Class #9:
 - **Concepts:**
   * Audio
   * Noise
@@ -129,17 +140,6 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
 - **LAB:**
   * DTMF tone decoder  
   * Speaker amplifier
-
-### Class #9:
-- **Concepts:**
-  * Power Supplies
-  * AC / DC
-- **Components:**
-  * Transformer
-  * Voltage regulator
-  * Bridge rectifier
-- **LAB:**
-  * Variable Power Supply
 
 ### Class #10:
 - **Concepts:**
