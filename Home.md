@@ -119,6 +119,17 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
 
 ### Class #8:
 - **Concepts:**
+  * Audio
+  * Noise
+  * Signal Generator
+- **Components:**
+  * ASIC IC
+- **LAB:**
+  * DTMF tone decoder  
+  * Speaker amplifier
+
+### Class #9:
+- **Concepts:**
   * Digital Signals                       
   * PWM (Pulse With Modulation)           
   * Step and Direction                    
@@ -129,17 +140,6 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
 - **LAB:**
   * PWM stepper  
   * PWM servo (using 555)
-
-### Class #9:
-- **Concepts:**
-  * Audio
-  * Noise
-  * Signal Generator
-- **Components:**
-  * ASIC IC
-- **LAB:**
-  * DTMF tone decoder  
-  * Speaker amplifier
 
 ### Class #10:
 - **Concepts:**
