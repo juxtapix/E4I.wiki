@@ -162,11 +162,11 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
 
 ### Class #12:
 - **Concepts:**
-  * TBD
-- **Components:**
-  * TBD
+  * Electromagnetic Spectrum
+- **Tools/Skills::**
+  * SDR
 - **LAB:**
-  * TBD
+  * 315MHz Radio Receiver
 
 ---
 
