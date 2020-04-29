@@ -1,7 +1,7 @@
 # Electronics for Inventors
 
 Pedro Oliveira  
-pedro.itp@nyu.edu  
+pedro.itp(at)nyu.edu  
 NYU ITP, Fall 2019  
 MON 3:20-6:15pm
 
