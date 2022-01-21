@@ -2,8 +2,8 @@
 
 Pedro Oliveira  
 pedro.itp(at)nyu.edu  
-NYU ITP, Fall 2019  
-MON 3:20-6:15pm
+NYU ITP, Fall 2022  
+WED 3:20-6:15pm
 
 ## Overview
 
