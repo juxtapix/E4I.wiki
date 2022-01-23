@@ -176,7 +176,9 @@ This class will use as a backbone the book "Practical Electronics for Inventors 
  Prerequisites include an open mind, interest for electronics, the drive to make, and physical computing.
 
 **Readings**   
-This class will use as a backbone the book "Practical Electronics for Inventors - 4th Edition" by Paul Scherz and Simon Monk, this is a required textbook. [link](https://www.amazon.com/Practical-Electronics-Inventors-Fourth-Scherz/dp/1259587541)
+This class will use as a backbone the book "Practical Electronics for Inventors - 4th Edition" by Paul Scherz and Simon Monk, this is a required textbook. [link](https://www.amazon.com/Practical-Electronics-Inventors-Fourth-Scherz/dp/1259587541)   
+
+It is expected that you will spend 6 to 8 hours a week on the class outside of class itself. This will include reviewing material, reading, watching videos, and learning about electronics. Please budget your time accordingly.
 
 **Supplies**   
 You will need basic supplies for circuit prototyping. [list](Supplies)
@@ -194,8 +196,18 @@ Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-polic
 
 
 **Conduct**  
-This class meets every Monday from 3:20pm to 6:15pm.
+This class meets every WED from 3:20pm to 6:15pm.
 Please be punctual and respectful. Laptops must be closed while fellow classmates are presenting work. Please be respectful with each other.
+
+**Participation**  
+This class will be highly participatory. You are expected to contribute to discussions, follow the Labs, build the circuits, and otherwise fully participate in class.
+
+**Terminology**   
+The field of Electronics and Electrical Engineering, has traditionally presented outdated, archaic and problematic language. This class will make of inclusive and gender-neutral terminology. [Suggestions/Alternatives](Terminology) 
+
+**Inclusivity**  
+This class is a harassment-free, and inclusive space for everyone, regardless of gender, sexual orientation, gender identity or expression, disability, physical appearance, age, race, ethnicity, political affiliation, national origin, or religion — and not limited to these aspects. [ITP/IMA - Code of Conduct](https://github.com/ITPNYU/ITP-IMA-Code-of-Conduct)
+
 
 ## Statement of Academic Integrity
 
