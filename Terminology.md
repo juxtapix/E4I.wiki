@@ -1,4 +1,4 @@
-The field of Electronics, Electrical Engineering and Technology in general, has traditionally presented outdated, archaic, problematic, ableist and racist language. This class will make use of inclusive and gender-neutral terminology.
+The field of Electronics, Electrical Engineering and Technology in general, has traditionally presented outdated, archaic, problematic, ableist and racist language. As a result, you will find offensive terms and acronyms in datasheets, books, and documentation. This class will make use of inclusive and gender-neutral terminology.
 
 ### Replacement Suggestions
 
