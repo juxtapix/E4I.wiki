@@ -228,3 +228,8 @@ Your health and safety are a priority at NYU. If you experience any health or me
 ## Statement on use of Electronic Devices
 
 Laptops will be an essential part of the course and may be used in class during workshops and for taking notes in lecture. Laptops must be closed during class discussions and student presentations. Phone use in class is strictly prohibited unless directly related to a presentation of your own work or if you are asked to do so as part of the curriculum.
+
+## Privacy
+
+This is a safe space where everyone is welcome to participate, learn and share. Students are expected to respect each other's privacy, both online and in person. While taking this class students, instructors and guests agree to not record, capture, or take snapshots, unless previously agreed upon.
+Recordings will be made for accommodation purposes only and will not be published online or shared otherwise.
