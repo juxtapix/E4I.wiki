@@ -1,5 +1,3 @@
-# Terminology
-
 The field of Electronics, Electrical Engineering and Technology in general, has traditionally presented outdated, archaic, problematic, ableist and racist language. This class will make of inclusive and gender-neutral terminology.
 
 ### Replacement Suggestions
