@@ -1,4 +1,5 @@
-Reading: 2.23.8 RC Time Constant (Capacitors)
+Reading: 
+2.23.8 RC Time Constant (Capacitors)
 
 ---
 
