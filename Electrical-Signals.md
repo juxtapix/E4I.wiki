@@ -2,7 +2,7 @@
 
 Electrical signals are waveforms that carries information. It usually refers to a voltage, but the term can be used for voltage or current inside a circuit.
 
-<!!! image sine-wave !!!>
+<img src="https://electronicsclub.info/images/wave.gif"><br>
 
 The above referenced graph shows the different properties of an electrical signal. It is shown through a sine wave, but these properties can be applied to any signal with consistent and repeating shapes.
 
