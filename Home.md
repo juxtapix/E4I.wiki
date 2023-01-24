@@ -3,7 +3,7 @@
 Pedro Oliveira  
 pedro.itp(at)nyu.edu  
 NYU ITP, Spring 2023  
-WED 3:20-6:15pm
+TUE 3:20-6:15pm
 
 ## Overview
 
@@ -196,7 +196,7 @@ Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-polic
 
 
 **Conduct**  
-This class meets every WED from 3:20pm to 6:15pm.
+This class meets every TUE from 3:20pm to 6:15pm.
 Please be punctual and respectful. Laptops must be closed while fellow classmates are presenting work. Please be respectful with each other.
 
 **Participation**  
