@@ -4,7 +4,7 @@ Pedro Oliveira
 pedro.itp(at)nyu.edu  
 [Office hours](https://itp.nyu.edu/help/office-hours/)   
 NYU ITP, Spring 2024  
-TUE 3:20-6:15pm
+THU 3:20-6:15pm
 
 ## Overview
 
