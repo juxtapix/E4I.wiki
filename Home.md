@@ -197,7 +197,7 @@ Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-polic
 
 
 **Conduct**  
-This class meets every TUE from 3:20pm to 6:15pm.
+This class meets every THU from 3:20pm to 6:15pm.
 Please be punctual and respectful. Laptops must be closed while fellow classmates are presenting work. Please be respectful with each other.
 
 **Participation**  
