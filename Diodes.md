@@ -34,3 +34,4 @@ References:
 
 https://electronicsclub.info/diodes.htm   
 https://learn.sparkfun.com/tutorials/diodes
+https://en.wikipedia.org/wiki/Diode_logic
