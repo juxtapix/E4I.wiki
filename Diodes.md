@@ -33,5 +33,5 @@ When the anode of the diode is given a voltage that is more positive than the ca
 References:   
 
 https://electronicsclub.info/diodes.htm   
-https://learn.sparkfun.com/tutorials/diodes
+https://learn.sparkfun.com/tutorials/diodes    
 https://en.wikipedia.org/wiki/Diode_logic
