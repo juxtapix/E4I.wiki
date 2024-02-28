@@ -4,3 +4,4 @@
 ## [Class 03](03.-Class)
 ## [Class 04](04.-Class)
 ## [Class 05](05.-Class)
+## [Class 06](06.-Class)
