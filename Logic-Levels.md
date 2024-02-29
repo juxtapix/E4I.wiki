@@ -33,3 +33,5 @@ https://learn.sparkfun.com/tutorials/digital-logic
 https://learn.sparkfun.com/tutorials/binary
 
 https://electronicsclub.info/gates.htm
+
+https://e2e.ti.com/support/logic-group/logic/f/logic-forum/862744/faq-what-s-the-difference-between-ttl-and-5v-cmos-logic
