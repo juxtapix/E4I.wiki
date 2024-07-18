@@ -15,5 +15,5 @@ The 6 digital logic gates are represented by these symbols below with inputs on 
 ---
 References:
 
-https://learn.sparkfun.com/tutorials/digital-logic?_ga=2.85763097.1208191500.1566415199-1684579667.1531009928
+https://learn.sparkfun.com/tutorials/digital-logic?_ga=2.85763097.1208191500.1566415199-1684579667.1531009928   
 https://hackaday.com/2024/07/18/secrets-of-the-old-digital-design-titans/
