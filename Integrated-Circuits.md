@@ -26,7 +26,7 @@ When it comes to DIL(dual in-Line) or DIP(dual in-line packages), the IC is encl
 The same way as other components, ICs also come in SMD packages developed to be assembled by machines.
 
 <p align="center">
-<img src="https://d2w9rnfcy7mm78.cloudfront.net/4170303/original_7dc845102b166b8dd4fdc704a9ca40f5.png" width="600">
+<img src="https://cdn.sparkfun.com/assets/c/7/a/1/9/51e0633cce395f867b000000.jpg">
 </p>
 
 <br>
