@@ -40,14 +40,8 @@ The same way as other components, ICs also come in SMD packages developed to be 
 **Sink**   
 The IC is said to be sinking current when the direction of current is flowing into the chip. For example, an LED placed between the IC *output pin* and *+V (positive power supply)* will turn on when the pin is low (0V).
 
-
-<! image !>
-
 **Source**  
 The IC is said to be sourcing current when the direction of current is flowing out from the chip. For example, an LED placed between the IC *output pin* and *0V (negative supply)* will turn on when the pin is high (+V).
-
-
-<! image !>
 
 
 ## Safety and Precautions
