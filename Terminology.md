@@ -40,7 +40,7 @@ The field of Electronics, Electrical Engineering and Technology in general, has 
   <!-- Context -->
   <td style="text-align:center;">Any </td>
   <!-- Alternatives -->
-  <td style="text-align:center;">Placehonder, Fake, Proxy</td>
+  <td style="text-align:center;">Placeholder, Fake, Proxy</td>
  </tr>
 
 </tbody>
