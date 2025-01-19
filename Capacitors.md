@@ -1,5 +1,3 @@
-# Capacitors
-
 ## Intro to Capacitors:
 
 Capacitors are a fundamental part of many electrical circuits because they have the ability to store electric charge. They are like a small charged electric battery. A very simple capacitor can be made from two conductive plates sandwiched with an insulating layer, aka a dielectric.
