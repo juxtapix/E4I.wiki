@@ -197,8 +197,8 @@ Please see ITP's statement on [Pass/Fail](http://help.itp.nyu.edu/academic-polic
 
 
 **Conduct**  
-This class meets every THU from 3:20pm to 6:15pm.
-Please be punctual and respectful. Laptops must be closed while fellow classmates are presenting work. Please be respectful with each other.
+This class meets every THU from 2:50pm to 5:50pm.
+Please be punctual and respectful to each other.
 
 **Participation**  
 This class will be highly participatory. You are expected to contribute to discussions, follow the Labs, build the circuits, and otherwise fully participate in class.
@@ -232,5 +232,5 @@ Laptops will be an essential part of the course and may be used in class during 
 
 ## Privacy
 
-This is a safe space where everyone is welcome to participate, learn and share. Students are expected to respect each other's privacy, both online and in person. While taking this class students, instructors and guests agree to not record, capture, or take snapshots, unless previously agreed upon.
+This is a space where everyone is welcome to participate, learn and share. Students are expected to respect each other's privacy, both online and in person. While taking this class students, instructors and guests agree to not record, capture, or take snapshots, unless previously agreed upon.
 Recordings will be made for accommodation purposes only and will not be published online or shared otherwise.
