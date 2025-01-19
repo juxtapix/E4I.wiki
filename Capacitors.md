@@ -2,7 +2,7 @@
 
 Capacitors are a fundamental part of many electrical circuits because they have the ability to store electric charge. They are like a small charged electric battery. A very simple capacitor can be made from two conductive plates sandwiched with an insulating layer, aka a dielectric.
 
-There are many types of capacitor but they can be categorized in two groups: **polarized** and **unpolarized**. They are both represented by a different circuit symbol.
+There are many types of capacitor but they can be categorized in two groups: **polarized** and **non-polarized**. They are both represented by a different circuit symbol.
 
 There's a wide range of applications for capacitors in a circuit. The most common applications for capacitors include smoothing power supplies, signal filtering and timing circuits.
 
