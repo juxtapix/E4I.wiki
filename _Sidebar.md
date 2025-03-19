@@ -7,4 +7,5 @@
 ## [Class 06](06.-Class)
 ## [Class 07](07.-Class)
 ## [Class 08](08.-Class)
+## [Class 09](09.-Class)
 
