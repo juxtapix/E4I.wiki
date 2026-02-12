@@ -2,4 +2,5 @@
 ## [Class 01](01.-Class)
 ## [Class 02](02.-Class)
 ## [Class 03](03.-Class)
+## [Class 04](04.-Class)
 ### [Terminology](Terminology)
